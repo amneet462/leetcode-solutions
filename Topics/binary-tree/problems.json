@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-11-30T05:27:03.268Z",
+  "updatedAt": "2026-11-30T05:33:53.195Z",
   "problems": [
     {
       "frontendId": "94",
@@ -744,6 +744,26 @@
           "path": "1325-delete-leaves-with-a-given-value/1325-delete-leaves-with-a-given-value.java",
           "sha": "3e2018d8f8c12330878cabe02864686d3d4ed50b",
           "lastSyncedAt": "2026-11-13T09:15:49.956Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2236",
+      "title": "Root Equals Sum of Children",
+      "slug": "root-equals-sum-of-children",
+      "problemName": "2236-root-equals-sum-of-children",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/root-equals-sum-of-children/",
+      "folderPath": "2236-root-equals-sum-of-children/",
+      "readmePath": "2236-root-equals-sum-of-children/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2236-root-equals-sum-of-children.java",
+          "path": "2236-root-equals-sum-of-children/2236-root-equals-sum-of-children.java",
+          "sha": "1db47f909844d3e3ae86cd701b3ff4855d0931bd",
+          "lastSyncedAt": "2026-11-30T05:33:53.195Z"
         }
       ]
     }
