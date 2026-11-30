@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 149 | 42 | 99 | 8 |
+| 150 | 43 | 99 | 8 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 10 days | 76 |
+| 1 days | 10 days | 77 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-17 | 1 |
 | 2026-10-18 | 3 |
 | 2026-10-21 | 1 |
 | 2026-10-24 | 3 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-11-21 | 2 |
 | 2026-11-24 | 6 |
 | 2026-11-25 | 1 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 75 | 50% |
-| Binary Tree | 37 | 25% |
-| Tree | 37 | 25% |
+| Binary Tree | 38 | 25% |
+| Tree | 38 | 25% |
 | Depth-First Search | 34 | 23% |
 | Stack | 27 | 18% |
 | Two Pointers | 25 | 17% |
@@ -54,7 +54,7 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
-| [Binary Tree](Topics/binary-tree/) | 37 |
+| [Binary Tree](Topics/binary-tree/) | 38 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
@@ -98,7 +98,7 @@ Contains topicwise list of solved problems.
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 37 |
+| [Tree](Topics/tree/) | 38 |
 | [Two Pointers](Topics/two-pointers/) | 25 |
 | [Union-Find](Topics/union-find/) | 6 |
 <!---LeetHub Summary End-->
