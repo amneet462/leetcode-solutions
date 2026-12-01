@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T15:01:02.752Z",
+  "updatedAt": "2026-12-01T15:23:16.109Z",
   "problems": [
     {
       "frontendId": "94",
@@ -663,7 +663,7 @@
           "filename": "0701-insert-into-a-binary-search-tree.java",
           "path": "0701-insert-into-a-binary-search-tree/0701-insert-into-a-binary-search-tree.java",
           "sha": "c851a8002361f70da6d4580d7e6cecb2e2d6d4fc",
-          "lastSyncedAt": "2026-11-13T09:18:34.291Z"
+          "lastSyncedAt": "2026-12-01T15:23:16.109Z"
         }
       ]
     },
