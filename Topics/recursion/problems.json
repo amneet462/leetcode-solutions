@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-24T10:14:29.786Z",
+  "updatedAt": "2026-12-04T14:57:17.234Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
           "sha": "0918e9c1caae5486cecb05456657e0a343899cf5",
           "lastSyncedAt": "2026-11-24T10:14:29.786Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "25",
+      "title": "Reverse Nodes in k-Group",
+      "slug": "reverse-nodes-in-k-group",
+      "problemName": "0025-reverse-nodes-in-k-group",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "folderPath": "0025-reverse-nodes-in-k-group/",
+      "readmePath": "0025-reverse-nodes-in-k-group/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0025-reverse-nodes-in-k-group.java",
+          "path": "0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
+          "sha": "8787e04bb3fcf432cbd0ce857885295c4cd988e0",
+          "lastSyncedAt": "2026-12-04T14:57:17.234Z"
         }
       ]
     },
