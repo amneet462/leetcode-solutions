@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 150 | 43 | 99 | 8 |
+| 151 | 43 | 99 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 77 |
+| 1 days | 10 days | 78 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-18 | 3 |
 | 2026-10-21 | 1 |
 | 2026-10-24 | 3 |
 | 2026-10-26 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-11-24 | 6 |
 | 2026-11-25 | 1 |
 | 2026-11-30 | 1 |
+| 2026-12-04 | 1 |
 
 ## Top Tags
 
@@ -76,7 +76,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
-| [Linked List](Topics/linked-list/) | 14 |
+| [Linked List](Topics/linked-list/) | 15 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 10 |
@@ -89,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Queue](Topics/queue/) | 3 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
-| [Recursion](Topics/recursion/) | 7 |
+| [Recursion](Topics/recursion/) | 8 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
 | [Sorting](Topics/sorting/) | 9 |
