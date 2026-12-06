@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 151 | 43 | 99 | 9 |
+| 152 | 43 | 100 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 78 |
+| 1 days | 10 days | 79 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-21 | 1 |
 | 2026-10-24 | 3 |
 | 2026-10-26 | 1 |
 | 2026-10-27 | 3 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-04 | 1 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 75 | 50% |
+| Array | 75 | 49% |
 | Binary Tree | 38 | 25% |
 | Tree | 38 | 25% |
-| Depth-First Search | 34 | 23% |
+| Depth-First Search | 34 | 22% |
 | Stack | 27 | 18% |
-| Two Pointers | 25 | 17% |
-| Breadth-First Search | 22 | 15% |
-| String | 19 | 13% |
-| Dynamic Programming | 18 | 12% |
+| Two Pointers | 25 | 16% |
+| Breadth-First Search | 22 | 14% |
+| String | 20 | 13% |
+| Dynamic Programming | 19 | 13% |
 | Binary Search | 16 | 11% |
 
 ## Topics
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 18 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 19 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -94,7 +94,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 8 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 27 |
-| [String](Topics/string/) | 19 |
+| [String](Topics/string/) | 20 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
