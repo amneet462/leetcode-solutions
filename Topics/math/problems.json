@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T06:12:41.830Z",
+  "updatedAt": "2026-12-06T13:54:34.010Z",
   "problems": [
     {
       "frontendId": "2",
@@ -84,6 +84,26 @@
           "path": "0202-happy-number/0202-happy-number.java",
           "sha": "c13d87ae60adca60b7f8653e2ba9f75c51f8aa8e",
           "lastSyncedAt": "2026-11-13T09:07:06.724Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "279",
+      "title": "Perfect Squares",
+      "slug": "perfect-squares",
+      "problemName": "0279-perfect-squares",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/perfect-squares/",
+      "folderPath": "0279-perfect-squares/",
+      "readmePath": "0279-perfect-squares/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0279-perfect-squares.java",
+          "path": "0279-perfect-squares/0279-perfect-squares.java",
+          "sha": "ad3cd412b22fceb080ee07e7efd0965a87ff782d",
+          "lastSyncedAt": "2026-12-06T13:54:34.010Z"
         }
       ]
     },
