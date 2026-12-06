@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 153 | 43 | 101 | 9 |
+| 154 | 43 | 102 | 9 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-04 | 1 |
-| 2026-12-06 | 2 |
+| 2026-12-06 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 76 | 50% |
+| Array | 76 | 49% |
 | Binary Tree | 38 | 25% |
 | Tree | 38 | 25% |
 | Depth-First Search | 34 | 22% |
 | Stack | 27 | 18% |
 | Two Pointers | 25 | 16% |
-| Breadth-First Search | 22 | 14% |
-| Dynamic Programming | 20 | 13% |
+| Breadth-First Search | 23 | 15% |
+| Dynamic Programming | 21 | 14% |
 | String | 20 | 13% |
 | Binary Search | 16 | 10% |
 
@@ -58,16 +58,16 @@ Contains topicwise list of solved problems.
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 22 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 23 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
-| [Complete Knapsack](Topics/complete-knapsack/) | 1 |
+| [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 34 |
 | [Design](Topics/design/) | 5 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 20 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 21 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -75,10 +75,10 @@ Contains topicwise list of solved problems.
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
-| [Knapsack Problem](Topics/knapsack-problem/) | 1 |
+| [Knapsack Problem](Topics/knapsack-problem/) | 2 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
-| [Math](Topics/math/) | 6 |
+| [Math](Topics/math/) | 7 |
 | [Matrix](Topics/matrix/) | 10 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
