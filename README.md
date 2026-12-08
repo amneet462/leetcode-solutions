@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 154 | 43 | 102 | 9 |
+| 155 | 43 | 103 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 79 |
+| 1 days | 10 days | 80 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-24 | 3 |
 | 2026-10-26 | 1 |
 | 2026-10-27 | 3 |
 | 2026-11-01 | 2 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-11-30 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-06 | 3 |
+| 2026-12-08 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 76 | 49% |
+| Array | 77 | 50% |
 | Binary Tree | 38 | 25% |
 | Tree | 38 | 25% |
 | Depth-First Search | 34 | 22% |
-| Stack | 27 | 18% |
+| Stack | 27 | 17% |
 | Two Pointers | 25 | 16% |
-| Breadth-First Search | 23 | 15% |
+| Breadth-First Search | 24 | 15% |
 | Dynamic Programming | 21 | 14% |
 | String | 20 | 13% |
 | Binary Search | 16 | 10% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 76 |
+| [Array](Topics/array/) | 77 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 16 |
@@ -58,7 +58,7 @@ Contains topicwise list of solved problems.
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 23 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 24 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Data Stream](Topics/data-stream/) | 1 |
@@ -79,7 +79,7 @@ Contains topicwise list of solved problems.
 | [Linked List](Topics/linked-list/) | 15 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Math](Topics/math/) | 7 |
-| [Matrix](Topics/matrix/) | 10 |
+| [Matrix](Topics/matrix/) | 11 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
