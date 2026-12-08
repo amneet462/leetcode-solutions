@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T14:09:44.301Z",
+  "updatedAt": "2026-12-08T05:45:23.179Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1304,6 +1304,26 @@
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
           "sha": "ca457f1e6210023f7914b47769cac7394f5341db",
           "lastSyncedAt": "2026-11-13T09:09:02.658Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "994",
+      "title": "Rotting Oranges",
+      "slug": "rotting-oranges",
+      "problemName": "0994-rotting-oranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotting-oranges/",
+      "folderPath": "0994-rotting-oranges/",
+      "readmePath": "0994-rotting-oranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0994-rotting-oranges.java",
+          "path": "0994-rotting-oranges/0994-rotting-oranges.java",
+          "sha": "8398874e33f1e30512d205f6b8334f383e160aaf",
+          "lastSyncedAt": "2026-12-08T05:45:23.179Z"
         }
       ]
     },
