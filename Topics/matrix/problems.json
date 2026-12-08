@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-07T14:09:44.301Z",
+  "updatedAt": "2026-12-08T05:45:23.179Z",
   "problems": [
     {
       "frontendId": "36",
@@ -164,6 +164,26 @@
           "path": "0733-flood-fill/0733-flood-fill.java",
           "sha": "00b805937576f5a4043f759400f238c2e68c1734",
           "lastSyncedAt": "2026-12-07T13:06:32.499Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "994",
+      "title": "Rotting Oranges",
+      "slug": "rotting-oranges",
+      "problemName": "0994-rotting-oranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotting-oranges/",
+      "folderPath": "0994-rotting-oranges/",
+      "readmePath": "0994-rotting-oranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0994-rotting-oranges.java",
+          "path": "0994-rotting-oranges/0994-rotting-oranges.java",
+          "sha": "8398874e33f1e30512d205f6b8334f383e160aaf",
+          "lastSyncedAt": "2026-12-08T05:45:23.179Z"
         }
       ]
     },
