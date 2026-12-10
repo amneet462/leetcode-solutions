@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-10T06:14:35.405Z",
+  "updatedAt": "2026-12-10T06:57:03.522Z",
   "problems": [
     {
       "frontendId": "22",
@@ -324,6 +324,26 @@
           "path": "0279-perfect-squares/0279-perfect-squares.java",
           "sha": "ad3cd412b22fceb080ee07e7efd0965a87ff782d",
           "lastSyncedAt": "2026-12-06T13:54:34.010Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "300",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "problemName": "0300-longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "folderPath": "0300-longest-increasing-subsequence/",
+      "readmePath": "0300-longest-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0300-longest-increasing-subsequence.java",
+          "path": "0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
+          "sha": "fa4555fbf16779035cc95100673d5f037d0e62f9",
+          "lastSyncedAt": "2026-12-10T06:57:03.522Z"
         }
       ]
     },
