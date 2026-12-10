@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 158 | 43 | 105 | 10 |
+| 159 | 43 | 106 | 10 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 1 |
 | 2026-12-06 | 3 |
 | 2026-12-08 | 1 |
-| 2026-12-10 | 3 |
+| 2026-12-10 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 78 | 49% |
+| Array | 79 | 50% |
 | Binary Tree | 38 | 24% |
 | Tree | 38 | 24% |
-| Depth-First Search | 34 | 22% |
+| Depth-First Search | 34 | 21% |
 | Stack | 27 | 17% |
+| Dynamic Programming | 25 | 16% |
 | Two Pointers | 25 | 16% |
 | Breadth-First Search | 24 | 15% |
-| Dynamic Programming | 24 | 15% |
 | String | 22 | 14% |
 | Binary Search | 17 | 11% |
 
@@ -49,8 +49,9 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 78 |
+| [Array](Topics/array/) | 79 |
 | [Backtracking](Topics/backtracking/) | 13 |
+| [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
@@ -67,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 24 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -77,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 2 |
 | [Linked List](Topics/linked-list/) | 15 |
-| [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
+| [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Math](Topics/math/) | 7 |
 | [Matrix](Topics/matrix/) | 11 |
@@ -91,6 +92,7 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 8 |
+| [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
 | [Sorting](Topics/sorting/) | 9 |
