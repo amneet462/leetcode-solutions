@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 157 | 43 | 104 | 10 |
+| 158 | 43 | 105 | 10 |
 
 ## Activity
 
@@ -28,31 +28,31 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 1 |
 | 2026-12-06 | 3 |
 | 2026-12-08 | 1 |
-| 2026-12-10 | 2 |
+| 2026-12-10 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 77 | 49% |
+| Array | 78 | 49% |
 | Binary Tree | 38 | 24% |
 | Tree | 38 | 24% |
 | Depth-First Search | 34 | 22% |
 | Stack | 27 | 17% |
 | Two Pointers | 25 | 16% |
 | Breadth-First Search | 24 | 15% |
-| Dynamic Programming | 23 | 15% |
+| Dynamic Programming | 24 | 15% |
 | String | 22 | 14% |
-| Binary Search | 16 | 10% |
+| Binary Search | 17 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 77 |
+| [Array](Topics/array/) | 78 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
-| [Binary Search](Topics/binary-search/) | 16 |
+| [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 38 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 23 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 24 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -77,6 +77,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 2 |
 | [Linked List](Topics/linked-list/) | 15 |
+| [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Math](Topics/math/) | 7 |
 | [Matrix](Topics/matrix/) | 11 |
