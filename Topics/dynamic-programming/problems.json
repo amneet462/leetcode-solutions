@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-08T06:06:32.363Z",
+  "updatedAt": "2026-12-10T05:40:58.133Z",
   "problems": [
     {
       "frontendId": "22",
@@ -124,6 +124,26 @@
           "path": "0070-climbing-stairs/0070-climbing-stairs.java",
           "sha": "5ac6e74e92b7b4026986b59d0a965d7ec3df07d5",
           "lastSyncedAt": "2026-12-06T06:12:41.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "72",
+      "title": "Edit Distance",
+      "slug": "edit-distance",
+      "problemName": "0072-edit-distance",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/edit-distance/",
+      "folderPath": "0072-edit-distance/",
+      "readmePath": "0072-edit-distance/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0072-edit-distance.java",
+          "path": "0072-edit-distance/0072-edit-distance.java",
+          "sha": "c89fef9a243f461aabb9a38a811dcc9489f285e4",
+          "lastSyncedAt": "2026-12-10T05:40:58.133Z"
         }
       ]
     },
