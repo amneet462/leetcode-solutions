@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-21T05:29:51.995Z",
+  "updatedAt": "2026-12-10T06:57:03.522Z",
   "problems": [
     {
       "frontendId": "74",
@@ -164,6 +164,26 @@
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "72aa89c0b3a65d62c845b3bec6446eb5e8aae329",
           "lastSyncedAt": "2026-11-13T09:07:39.595Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "300",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "problemName": "0300-longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "folderPath": "0300-longest-increasing-subsequence/",
+      "readmePath": "0300-longest-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0300-longest-increasing-subsequence.java",
+          "path": "0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
+          "sha": "fa4555fbf16779035cc95100673d5f037d0e62f9",
+          "lastSyncedAt": "2026-12-10T06:57:03.522Z"
         }
       ]
     },
