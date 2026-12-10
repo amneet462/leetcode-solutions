@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 156 | 43 | 104 | 9 |
+| 157 | 43 | 104 | 10 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 1 |
 | 2026-12-06 | 3 |
 | 2026-12-08 | 1 |
-| 2026-12-10 | 1 |
+| 2026-12-10 | 2 |
 
 ## Top Tags
 
@@ -41,8 +41,8 @@ Contains topicwise list of solved problems.
 | Stack | 27 | 17% |
 | Two Pointers | 25 | 16% |
 | Breadth-First Search | 24 | 15% |
-| Dynamic Programming | 22 | 14% |
-| String | 21 | 13% |
+| Dynamic Programming | 23 | 15% |
+| String | 22 | 14% |
 | Binary Search | 16 | 10% |
 
 ## Topics
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 22 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 23 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -94,7 +94,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 8 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 27 |
-| [String](Topics/string/) | 21 |
+| [String](Topics/string/) | 22 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
