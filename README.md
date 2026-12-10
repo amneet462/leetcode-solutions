@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 155 | 43 | 103 | 9 |
+| 156 | 43 | 104 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 80 |
+| 1 days | 10 days | 81 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-26 | 1 |
 | 2026-10-27 | 3 |
 | 2026-11-01 | 2 |
 | 2026-11-03 | 2 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 1 |
 | 2026-12-06 | 3 |
 | 2026-12-08 | 1 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 77 | 50% |
-| Binary Tree | 38 | 25% |
-| Tree | 38 | 25% |
+| Array | 77 | 49% |
+| Binary Tree | 38 | 24% |
+| Tree | 38 | 24% |
 | Depth-First Search | 34 | 22% |
 | Stack | 27 | 17% |
 | Two Pointers | 25 | 16% |
 | Breadth-First Search | 24 | 15% |
-| Dynamic Programming | 21 | 14% |
-| String | 20 | 13% |
+| Dynamic Programming | 22 | 14% |
+| String | 21 | 13% |
 | Binary Search | 16 | 10% |
 
 ## Topics
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 21 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 22 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -94,7 +94,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 8 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 27 |
-| [String](Topics/string/) | 20 |
+| [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
