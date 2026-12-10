@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-10T06:57:03.522Z",
+  "updatedAt": "2026-12-10T14:10:04.423Z",
   "problems": [
     {
       "frontendId": "22",
@@ -444,6 +444,26 @@
           "path": "0542-01-matrix/0542-01-matrix.java",
           "sha": "eb63771af1d9379db2a34a5d4f5018520b8bd4f0",
           "lastSyncedAt": "2026-12-08T06:06:32.363Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "673",
+      "title": "Number of Longest Increasing Subsequence",
+      "slug": "number-of-longest-increasing-subsequence",
+      "problemName": "0673-number-of-longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+      "folderPath": "0673-number-of-longest-increasing-subsequence/",
+      "readmePath": "0673-number-of-longest-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0673-number-of-longest-increasing-subsequence.java",
+          "path": "0673-number-of-longest-increasing-subsequence/0673-number-of-longest-increasing-subsequence.java",
+          "sha": "f2573576d3232ab1d62e591ec52a045debb3328c",
+          "lastSyncedAt": "2026-12-10T14:10:04.423Z"
         }
       ]
     },
