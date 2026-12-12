@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-12T09:15:26.936Z",
+  "updatedAt": "2026-12-12T09:59:17.545Z",
   "problems": [
     {
       "frontendId": "94",
@@ -383,7 +383,7 @@
           "filename": "0226-invert-binary-tree.java",
           "path": "0226-invert-binary-tree/0226-invert-binary-tree.java",
           "sha": "269f5c726bd9061105b4df711fb8076c1fe063a2",
-          "lastSyncedAt": "2026-11-13T09:16:18.630Z"
+          "lastSyncedAt": "2026-12-12T09:59:17.545Z"
         }
       ]
     },
