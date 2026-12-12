@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-12T15:04:10.066Z",
+  "updatedAt": "2026-12-12T15:11:42.239Z",
   "problems": [
     {
       "frontendId": "22",
@@ -144,6 +144,26 @@
           "path": "0063-unique-paths-ii/0063-unique-paths-ii.java",
           "sha": "0ca4b0b4a75ee9736a0068e007d7ced148e54dd8",
           "lastSyncedAt": "2026-12-12T15:04:10.066Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "64",
+      "title": "Minimum Path Sum",
+      "slug": "minimum-path-sum",
+      "problemName": "0064-minimum-path-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
+      "folderPath": "0064-minimum-path-sum/",
+      "readmePath": "0064-minimum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0064-minimum-path-sum.java",
+          "path": "0064-minimum-path-sum/0064-minimum-path-sum.java",
+          "sha": "dc849d263e40851b080c5cb6c48bcc2e85b0117d",
+          "lastSyncedAt": "2026-12-12T15:11:42.239Z"
         }
       ]
     },
