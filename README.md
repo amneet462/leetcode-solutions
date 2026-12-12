@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 161 | 43 | 108 | 10 |
+| 162 | 43 | 109 | 10 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 3 |
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
-| 2026-12-12 | 2 |
+| 2026-12-12 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 79 | 49% |
+| Array | 80 | 49% |
 | Binary Tree | 39 | 24% |
 | Tree | 39 | 24% |
 | Depth-First Search | 35 | 22% |
+| Dynamic Programming | 27 | 17% |
 | Stack | 27 | 17% |
-| Dynamic Programming | 26 | 16% |
-| Breadth-First Search | 25 | 16% |
-| Two Pointers | 25 | 16% |
+| Breadth-First Search | 25 | 15% |
+| Two Pointers | 25 | 15% |
 | String | 22 | 14% |
-| Binary Search | 17 | 11% |
+| Binary Search | 17 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 79 |
+| [Array](Topics/array/) | 80 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -69,7 +69,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 27 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -82,7 +82,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Math](Topics/math/) | 8 |
-| [Matrix](Topics/matrix/) | 11 |
+| [Matrix](Topics/matrix/) | 12 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
