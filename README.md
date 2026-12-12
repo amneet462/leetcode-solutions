@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 159 | 43 | 106 | 10 |
+| 160 | 43 | 107 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 81 |
+| 1 days | 10 days | 82 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-27 | 3 |
 | 2026-11-01 | 2 |
 | 2026-11-03 | 2 |
 | 2026-11-05 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 3 |
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 79 | 50% |
-| Binary Tree | 38 | 24% |
-| Tree | 38 | 24% |
-| Depth-First Search | 34 | 21% |
+| Array | 79 | 49% |
+| Binary Tree | 39 | 24% |
+| Tree | 39 | 24% |
+| Depth-First Search | 35 | 22% |
 | Stack | 27 | 17% |
+| Breadth-First Search | 25 | 16% |
 | Dynamic Programming | 25 | 16% |
 | Two Pointers | 25 | 16% |
-| Breadth-First Search | 24 | 15% |
 | String | 22 | 14% |
 | Binary Search | 17 | 11% |
 
@@ -55,15 +55,15 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
-| [Binary Tree](Topics/binary-tree/) | 38 |
+| [Binary Tree](Topics/binary-tree/) | 39 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 24 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 25 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 34 |
+| [Depth-First Search](Topics/depth-first-search/) | 35 |
 | [Design](Topics/design/) | 5 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
@@ -101,7 +101,7 @@ Contains topicwise list of solved problems.
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 38 |
+| [Tree](Topics/tree/) | 39 |
 | [Two Pointers](Topics/two-pointers/) | 25 |
 | [Union-Find](Topics/union-find/) | 6 |
 <!---LeetHub Summary End-->
