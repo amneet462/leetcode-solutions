@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T14:10:04.423Z",
+  "updatedAt": "2026-12-12T12:16:04.913Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1243,7 +1243,7 @@
           "filename": "0746-min-cost-climbing-stairs.java",
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.java",
           "sha": "b5bd1ced1d48b0a5e0a5e6978e117d4df33c8066",
-          "lastSyncedAt": "2026-11-17T13:40:34.004Z"
+          "lastSyncedAt": "2026-12-12T12:16:04.913Z"
         }
       ]
     },
