@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 160 | 43 | 107 | 10 |
+| 161 | 43 | 108 | 10 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 3 |
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
-| 2026-12-12 | 1 |
+| 2026-12-12 | 2 |
 
 ## Top Tags
 
@@ -39,8 +39,8 @@ Contains topicwise list of solved problems.
 | Tree | 39 | 24% |
 | Depth-First Search | 35 | 22% |
 | Stack | 27 | 17% |
+| Dynamic Programming | 26 | 16% |
 | Breadth-First Search | 25 | 16% |
-| Dynamic Programming | 25 | 16% |
 | Two Pointers | 25 | 16% |
 | String | 22 | 14% |
 | Binary Search | 17 | 11% |
@@ -61,6 +61,7 @@ Contains topicwise list of solved problems.
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 25 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
+| [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 35 |
@@ -68,7 +69,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -80,7 +81,7 @@ Contains topicwise list of solved problems.
 | [Linked List](Topics/linked-list/) | 15 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
-| [Math](Topics/math/) | 7 |
+| [Math](Topics/math/) | 8 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
