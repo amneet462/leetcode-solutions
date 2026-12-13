@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-12T15:11:42.239Z",
+  "updatedAt": "2026-12-13T10:52:22.346Z",
   "problems": [
     {
       "frontendId": "36",
@@ -204,6 +204,26 @@
           "path": "0733-flood-fill/0733-flood-fill.java",
           "sha": "00b805937576f5a4043f759400f238c2e68c1734",
           "lastSyncedAt": "2026-12-07T13:06:32.499Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "931",
+      "title": "Minimum Falling Path Sum",
+      "slug": "minimum-falling-path-sum",
+      "problemName": "0931-minimum-falling-path-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-falling-path-sum/",
+      "folderPath": "0931-minimum-falling-path-sum/",
+      "readmePath": "0931-minimum-falling-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0931-minimum-falling-path-sum.java",
+          "path": "0931-minimum-falling-path-sum/0931-minimum-falling-path-sum.java",
+          "sha": "b822bf914ecd141804eef076c77a60e87319e92c",
+          "lastSyncedAt": "2026-12-13T10:52:22.346Z"
         }
       ]
     },
