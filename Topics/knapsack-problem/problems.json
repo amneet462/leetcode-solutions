@@ -5,7 +5,7 @@
     "name": "Knapsack Problem",
     "tagId": "74909"
   },
-  "updatedAt": "2026-12-12T12:53:58.056Z",
+  "updatedAt": "2026-12-13T11:03:30.261Z",
   "problems": [
     {
       "frontendId": "279",
@@ -44,6 +44,26 @@
           "path": "0322-coin-change/0322-coin-change.java",
           "sha": "9167b8115d33c1e9699292d1839797a6e887ccdb",
           "lastSyncedAt": "2026-12-06T13:42:25.646Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "416",
+      "title": "Partition Equal Subset Sum",
+      "slug": "partition-equal-subset-sum",
+      "problemName": "0416-partition-equal-subset-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/",
+      "folderPath": "0416-partition-equal-subset-sum/",
+      "readmePath": "0416-partition-equal-subset-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0416-partition-equal-subset-sum.java",
+          "path": "0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.java",
+          "sha": "2c42deb22497afd25e2d4c13d378c1586bada830",
+          "lastSyncedAt": "2026-12-13T11:03:30.261Z"
         }
       ]
     }
