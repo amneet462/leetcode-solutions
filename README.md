@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 166 | 43 | 113 | 10 |
+| 167 | 43 | 114 | 10 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
 | 2026-12-12 | 4 |
-| 2026-12-13 | 3 |
+| 2026-12-13 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 51% |
+| Array | 85 | 51% |
 | Binary Tree | 39 | 23% |
 | Tree | 39 | 23% |
 | Depth-First Search | 35 | 21% |
-| Dynamic Programming | 31 | 19% |
+| Dynamic Programming | 32 | 19% |
 | Stack | 27 | 16% |
 | Breadth-First Search | 25 | 15% |
 | Two Pointers | 25 | 15% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
-| [Array](Topics/array/) | 84 |
+| [Array](Topics/array/) | 85 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -63,14 +63,14 @@ Contains topicwise list of solved problems.
 | [Breadth-First Search](Topics/breadth-first-search/) | 25 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
-| [Complete Knapsack](Topics/complete-knapsack/) | 2 |
+| [Complete Knapsack](Topics/complete-knapsack/) | 3 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 35 |
 | [Design](Topics/design/) | 5 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 31 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 32 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -78,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
-| [Knapsack Problem](Topics/knapsack-problem/) | 3 |
+| [Knapsack Problem](Topics/knapsack-problem/) | 4 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
