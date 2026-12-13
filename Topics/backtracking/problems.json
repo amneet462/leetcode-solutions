@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-11-13T09:29:12.815Z",
+  "updatedAt": "2026-12-13T12:28:37.854Z",
   "problems": [
     {
       "frontendId": "17",
@@ -244,6 +244,26 @@
           "path": "0257-binary-tree-paths/0257-binary-tree-paths.java",
           "sha": "372834eb188e1e725b3f251f9cd3be1f334b47bf",
           "lastSyncedAt": "2026-11-13T09:15:06.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "494",
+      "title": "Target Sum",
+      "slug": "target-sum",
+      "problemName": "0494-target-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/target-sum/",
+      "folderPath": "0494-target-sum/",
+      "readmePath": "0494-target-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0494-target-sum.java",
+          "path": "0494-target-sum/0494-target-sum.java",
+          "sha": "8916929cda9a8b3577cdc46912d6e5fb360ba4fb",
+          "lastSyncedAt": "2026-12-13T12:28:37.854Z"
         }
       ]
     },
