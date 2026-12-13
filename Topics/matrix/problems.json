@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-13T10:52:22.346Z",
+  "updatedAt": "2026-12-13T10:53:00.226Z",
   "problems": [
     {
       "frontendId": "36",
@@ -223,7 +223,7 @@
           "filename": "0931-minimum-falling-path-sum.java",
           "path": "0931-minimum-falling-path-sum/0931-minimum-falling-path-sum.java",
           "sha": "b822bf914ecd141804eef076c77a60e87319e92c",
-          "lastSyncedAt": "2026-12-13T10:52:22.346Z"
+          "lastSyncedAt": "2026-12-13T10:53:00.226Z"
         }
       ]
     },
