@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-12T15:11:42.239Z",
+  "updatedAt": "2026-12-13T10:30:19.648Z",
   "problems": [
     {
       "frontendId": "22",
@@ -264,6 +264,26 @@
           "path": "0115-distinct-subsequences/0115-distinct-subsequences.java",
           "sha": "e290ac87fe58c0edfa4464a3e3d528ccf89a284b",
           "lastSyncedAt": "2026-12-10T06:14:35.405Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "120",
+      "title": "Triangle",
+      "slug": "triangle",
+      "problemName": "0120-triangle",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+      "folderPath": "0120-triangle/",
+      "readmePath": "0120-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0120-triangle.java",
+          "path": "0120-triangle/0120-triangle.java",
+          "sha": "48cc98a1cb6c5ed59f34b905ba59e378f347b490",
+          "lastSyncedAt": "2026-12-13T10:30:19.648Z"
         }
       ]
     },
