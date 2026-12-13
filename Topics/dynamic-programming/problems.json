@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-13T11:03:30.261Z",
+  "updatedAt": "2026-12-13T12:16:02.714Z",
   "problems": [
     {
       "frontendId": "22",
@@ -524,6 +524,26 @@
           "path": "0509-fibonacci-number/0509-fibonacci-number.java",
           "sha": "f2ccc7d15cacd75543936cf968459796f423c740",
           "lastSyncedAt": "2026-12-06T05:57:29.312Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "518",
+      "title": "Coin Change II",
+      "slug": "coin-change-ii",
+      "problemName": "0518-coin-change-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/coin-change-ii/",
+      "folderPath": "0518-coin-change-ii/",
+      "readmePath": "0518-coin-change-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0518-coin-change-ii.java",
+          "path": "0518-coin-change-ii/0518-coin-change-ii.java",
+          "sha": "dd3d81be5196f5afee70192f0389a37ba49d66cc",
+          "lastSyncedAt": "2026-12-13T12:16:02.714Z"
         }
       ]
     },
