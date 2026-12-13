@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 165 | 43 | 112 | 10 |
+| 166 | 43 | 113 | 10 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
 | 2026-12-12 | 4 |
-| 2026-12-13 | 2 |
+| 2026-12-13 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 83 | 50% |
-| Binary Tree | 39 | 24% |
-| Tree | 39 | 24% |
+| Array | 84 | 51% |
+| Binary Tree | 39 | 23% |
+| Tree | 39 | 23% |
 | Depth-First Search | 35 | 21% |
-| Dynamic Programming | 30 | 18% |
+| Dynamic Programming | 31 | 19% |
 | Stack | 27 | 16% |
 | Breadth-First Search | 25 | 15% |
 | Two Pointers | 25 | 15% |
@@ -49,7 +49,8 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 83 |
+| [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
+| [Array](Topics/array/) | 84 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -69,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 30 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 31 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -77,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
-| [Knapsack Problem](Topics/knapsack-problem/) | 2 |
+| [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
