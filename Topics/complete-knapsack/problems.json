@@ -5,7 +5,7 @@
     "name": "Complete Knapsack",
     "tagId": "122076"
   },
-  "updatedAt": "2026-12-12T12:53:58.056Z",
+  "updatedAt": "2026-12-13T12:16:02.714Z",
   "problems": [
     {
       "frontendId": "279",
@@ -44,6 +44,26 @@
           "path": "0322-coin-change/0322-coin-change.java",
           "sha": "9167b8115d33c1e9699292d1839797a6e887ccdb",
           "lastSyncedAt": "2026-12-06T13:42:25.646Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "518",
+      "title": "Coin Change II",
+      "slug": "coin-change-ii",
+      "problemName": "0518-coin-change-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/coin-change-ii/",
+      "folderPath": "0518-coin-change-ii/",
+      "readmePath": "0518-coin-change-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0518-coin-change-ii.java",
+          "path": "0518-coin-change-ii/0518-coin-change-ii.java",
+          "sha": "dd3d81be5196f5afee70192f0389a37ba49d66cc",
+          "lastSyncedAt": "2026-12-13T12:16:02.714Z"
         }
       ]
     }
