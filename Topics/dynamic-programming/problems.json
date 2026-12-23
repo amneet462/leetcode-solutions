@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-23T10:35:39.645Z",
+  "updatedAt": "2026-12-23T10:37:38.225Z",
   "problems": [
     {
       "frontendId": "22",
@@ -303,7 +303,7 @@
           "filename": "0122-best-time-to-buy-and-sell-stock-ii.java",
           "path": "0122-best-time-to-buy-and-sell-stock-ii/0122-best-time-to-buy-and-sell-stock-ii.java",
           "sha": "79d77cc420520268052a3bd9465c6709ce123ca7",
-          "lastSyncedAt": "2026-11-13T09:19:01.190Z"
+          "lastSyncedAt": "2026-12-23T10:37:38.225Z"
         }
       ]
     },
