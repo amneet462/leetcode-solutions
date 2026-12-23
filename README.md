@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 170 | 43 | 117 | 10 |
+| 171 | 44 | 117 | 10 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 4 |
 | 2026-12-12 | 4 |
 | 2026-12-13 | 5 |
-| 2026-12-23 | 2 |
+| 2026-12-23 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 88 | 52% |
+| Array | 89 | 52% |
 | Binary Tree | 39 | 23% |
 | Tree | 39 | 23% |
-| Depth-First Search | 35 | 21% |
-| Dynamic Programming | 35 | 21% |
+| Dynamic Programming | 36 | 21% |
+| Depth-First Search | 35 | 20% |
 | Stack | 27 | 16% |
 | Breadth-First Search | 25 | 15% |
 | Two Pointers | 25 | 15% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 88 |
+| [Array](Topics/array/) | 89 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 35 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 36 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
