@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T10:08:39.665Z",
+  "updatedAt": "2026-12-23T10:23:13.065Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1264,6 +1264,26 @@
           "path": "0682-baseball-game/0682-baseball-game.java",
           "sha": "4f49ad1c311f2370b79db0fba0cf4219fc786b20",
           "lastSyncedAt": "2026-11-13T09:04:44.595Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "714",
+      "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+      "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+      "problemName": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+      "folderPath": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee/",
+      "readmePath": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee.java",
+          "path": "0714-best-time-to-buy-and-sell-stock-with-transaction-fee/0714-best-time-to-buy-and-sell-stock-with-transaction-fee.java",
+          "sha": "121ae866c20d80f8742ff8f7233615086fa5c37a",
+          "lastSyncedAt": "2026-12-23T10:23:13.065Z"
         }
       ]
     },
