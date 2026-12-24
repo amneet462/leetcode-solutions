@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-23T10:41:27.264Z",
+  "updatedAt": "2026-12-24T11:02:00.953Z",
   "problems": [
     {
       "frontendId": "22",
@@ -544,6 +544,26 @@
           "path": "0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.java",
           "sha": "2c42deb22497afd25e2d4c13d378c1586bada830",
           "lastSyncedAt": "2026-12-13T11:03:30.261Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "435",
+      "title": "Non-overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "problemName": "0435-non-overlapping-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "folderPath": "0435-non-overlapping-intervals/",
+      "readmePath": "0435-non-overlapping-intervals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0435-non-overlapping-intervals.java",
+          "path": "0435-non-overlapping-intervals/0435-non-overlapping-intervals.java",
+          "sha": "da0c1a2c9d4867de7fa7c0a7fa0e9621c607884b",
+          "lastSyncedAt": "2026-12-24T11:02:00.953Z"
         }
       ]
     },
