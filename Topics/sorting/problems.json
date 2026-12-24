@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-13T09:27:46.098Z",
+  "updatedAt": "2026-12-24T05:51:56.140Z",
   "problems": [
     {
       "frontendId": "15",
@@ -124,6 +124,26 @@
           "path": "0148-sort-list/0148-sort-list.java",
           "sha": "f64714d6cf066a740c70a56664c29cb838f107c8",
           "lastSyncedAt": "2026-11-13T09:27:46.098Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0561-array-partition.java",
+          "path": "0561-array-partition/0561-array-partition.java",
+          "sha": "790e8bf02842499303b9bdc0d783f1b0656d5e08",
+          "lastSyncedAt": "2026-12-24T05:51:56.140Z"
         }
       ]
     },
