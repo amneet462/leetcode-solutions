@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-24T11:02:00.953Z",
+  "updatedAt": "2026-12-24T11:15:49.738Z",
   "problems": [
     {
       "frontendId": "11",
@@ -144,6 +144,26 @@
           "path": "0435-non-overlapping-intervals/0435-non-overlapping-intervals.java",
           "sha": "da0c1a2c9d4867de7fa7c0a7fa0e9621c607884b",
           "lastSyncedAt": "2026-12-24T11:02:00.953Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "452",
+      "title": "Minimum Number of Arrows to Burst Balloons",
+      "slug": "minimum-number-of-arrows-to-burst-balloons",
+      "problemName": "0452-minimum-number-of-arrows-to-burst-balloons",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+      "folderPath": "0452-minimum-number-of-arrows-to-burst-balloons/",
+      "readmePath": "0452-minimum-number-of-arrows-to-burst-balloons/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0452-minimum-number-of-arrows-to-burst-balloons.java",
+          "path": "0452-minimum-number-of-arrows-to-burst-balloons/0452-minimum-number-of-arrows-to-burst-balloons.java",
+          "sha": "af676307f8910077d6bdbb27d95b5769d3cb2bc9",
+          "lastSyncedAt": "2026-12-24T11:15:49.738Z"
         }
       ]
     },
