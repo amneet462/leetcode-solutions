@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T10:41:27.264Z",
+  "updatedAt": "2026-12-24T05:51:56.140Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1244,6 +1244,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "949453c8ae7800552b9d2b85822d8701ea45649c",
           "lastSyncedAt": "2026-11-22T09:29:27.641Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0561-array-partition.java",
+          "path": "0561-array-partition/0561-array-partition.java",
+          "sha": "790e8bf02842499303b9bdc0d783f1b0656d5e08",
+          "lastSyncedAt": "2026-12-24T05:51:56.140Z"
         }
       ]
     },
