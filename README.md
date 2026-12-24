@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 174 | 45 | 119 | 10 |
+| 175 | 45 | 120 | 10 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 4 |
 | 2026-12-13 | 5 |
 | 2026-12-23 | 3 |
-| 2026-12-24 | 3 |
+| 2026-12-24 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 92 | 53% |
+| Array | 93 | 53% |
 | Binary Tree | 39 | 22% |
 | Tree | 39 | 22% |
 | Dynamic Programming | 37 | 21% |
 | Depth-First Search | 35 | 20% |
-| Stack | 27 | 16% |
+| Stack | 27 | 15% |
 | Breadth-First Search | 25 | 14% |
 | Two Pointers | 25 | 14% |
 | String | 22 | 13% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 92 |
+| [Array](Topics/array/) | 93 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -75,7 +75,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
-| [Greedy](Topics/greedy/) | 12 |
+| [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
@@ -99,7 +99,7 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 12 |
+| [Sorting](Topics/sorting/) | 13 |
 | [Stack](Topics/stack/) | 27 |
 | [String](Topics/string/) | 22 |
 | [String Matching](Topics/string-matching/) | 1 |
