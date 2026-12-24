@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "hungarian-algorithm",
+    "name": "Hungarian Algorithm",
+    "tagId": "92600"
+  },
+  "updatedAt": "2026-12-24T06:18:07.923Z",
+  "problems": [
+    {
+      "frontendId": "1029",
+      "title": "Two City Scheduling",
+      "slug": "two-city-scheduling",
+      "problemName": "1029-two-city-scheduling",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-city-scheduling/",
+      "folderPath": "1029-two-city-scheduling/",
+      "readmePath": "1029-two-city-scheduling/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1029-two-city-scheduling.java",
+          "path": "1029-two-city-scheduling/1029-two-city-scheduling.java",
+          "sha": "0406e168828769edd8daf87b45e91f39b37b6a0b",
+          "lastSyncedAt": "2026-12-24T06:18:07.923Z"
+        }
+      ]
+    }
+  ]
+}
