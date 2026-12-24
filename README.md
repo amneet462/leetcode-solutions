@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 173 | 45 | 118 | 10 |
+| 174 | 45 | 119 | 10 |
 
 ## Activity
 
@@ -28,16 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 4 |
 | 2026-12-13 | 5 |
 | 2026-12-23 | 3 |
-| 2026-12-24 | 2 |
+| 2026-12-24 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 91 | 53% |
-| Binary Tree | 39 | 23% |
-| Tree | 39 | 23% |
-| Dynamic Programming | 36 | 21% |
+| Array | 92 | 53% |
+| Binary Tree | 39 | 22% |
+| Tree | 39 | 22% |
+| Dynamic Programming | 37 | 21% |
 | Depth-First Search | 35 | 20% |
 | Stack | 27 | 16% |
 | Breadth-First Search | 25 | 14% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 91 |
+| [Array](Topics/array/) | 92 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -71,11 +71,11 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 36 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 37 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
-| [Greedy](Topics/greedy/) | 11 |
+| [Greedy](Topics/greedy/) | 12 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
@@ -99,7 +99,7 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 11 |
+| [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 27 |
 | [String](Topics/string/) | 22 |
 | [String Matching](Topics/string-matching/) | 1 |
