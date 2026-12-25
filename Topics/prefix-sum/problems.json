@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-11-22T09:29:27.641Z",
+  "updatedAt": "2026-12-25T07:22:18.074Z",
   "problems": [
     {
       "frontendId": "209",
@@ -124,6 +124,26 @@
           "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
           "sha": "b3ffc8b7e6ed5727131afb09d06f196f95529f0a",
           "lastSyncedAt": "2026-11-21T05:29:51.995Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1094",
+      "title": "Car Pooling",
+      "slug": "car-pooling",
+      "problemName": "1094-car-pooling",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/car-pooling/",
+      "folderPath": "1094-car-pooling/",
+      "readmePath": "1094-car-pooling/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1094-car-pooling.java",
+          "path": "1094-car-pooling/1094-car-pooling.java",
+          "sha": "b93341e0b235a351179b2c5401e986ade1f348ce",
+          "lastSyncedAt": "2026-12-25T07:22:18.074Z"
         }
       ]
     },
