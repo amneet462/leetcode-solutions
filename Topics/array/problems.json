@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T07:08:53.105Z",
+  "updatedAt": "2026-12-25T07:22:18.074Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1744,6 +1744,26 @@
           "path": "1029-two-city-scheduling/1029-two-city-scheduling.java",
           "sha": "0406e168828769edd8daf87b45e91f39b37b6a0b",
           "lastSyncedAt": "2026-12-24T06:18:07.923Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1094",
+      "title": "Car Pooling",
+      "slug": "car-pooling",
+      "problemName": "1094-car-pooling",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/car-pooling/",
+      "folderPath": "1094-car-pooling/",
+      "readmePath": "1094-car-pooling/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1094-car-pooling.java",
+          "path": "1094-car-pooling/1094-car-pooling.java",
+          "sha": "b93341e0b235a351179b2c5401e986ade1f348ce",
+          "lastSyncedAt": "2026-12-25T07:22:18.074Z"
         }
       ]
     },
