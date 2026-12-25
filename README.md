@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 176 | 45 | 121 | 10 |
+| 177 | 45 | 122 | 10 |
 
 ## Activity
 
@@ -28,13 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-13 | 5 |
 | 2026-12-23 | 3 |
 | 2026-12-24 | 4 |
-| 2026-12-25 | 1 |
+| 2026-12-25 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 94 | 53% |
+| Array | 95 | 54% |
 | Binary Tree | 39 | 22% |
 | Tree | 39 | 22% |
 | Dynamic Programming | 37 | 21% |
@@ -42,7 +42,7 @@ Contains topicwise list of solved problems.
 | Stack | 27 | 15% |
 | Two Pointers | 26 | 15% |
 | Breadth-First Search | 25 | 14% |
-| String | 22 | 13% |
+| String | 22 | 12% |
 | Binary Search | 17 | 10% |
 
 ## Topics
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 94 |
+| [Array](Topics/array/) | 95 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -78,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 16 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Hungarian Algorithm](Topics/hungarian-algorithm/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 5 |
 | [Linked List](Topics/linked-list/) | 15 |
@@ -91,15 +91,15 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 11 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 7 |
+| [Prefix Sum](Topics/prefix-sum/) | 8 |
 | [Queue](Topics/queue/) | 3 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 8 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 5 |
+| [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 13 |
+| [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 27 |
 | [String](Topics/string/) | 22 |
 | [String Matching](Topics/string-matching/) | 1 |
