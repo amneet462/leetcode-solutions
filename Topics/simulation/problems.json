@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-13T09:22:18.589Z",
+  "updatedAt": "2026-12-25T07:22:18.074Z",
   "problems": [
     {
       "frontendId": "682",
@@ -64,6 +64,26 @@
           "path": "0946-validate-stack-sequences/0946-validate-stack-sequences.java",
           "sha": "50f14438150024bba6c731e41d534949f050373b",
           "lastSyncedAt": "2026-11-13T09:04:23.063Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1094",
+      "title": "Car Pooling",
+      "slug": "car-pooling",
+      "problemName": "1094-car-pooling",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/car-pooling/",
+      "folderPath": "1094-car-pooling/",
+      "readmePath": "1094-car-pooling/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1094-car-pooling.java",
+          "path": "1094-car-pooling/1094-car-pooling.java",
+          "sha": "b93341e0b235a351179b2c5401e986ade1f348ce",
+          "lastSyncedAt": "2026-12-25T07:22:18.074Z"
         }
       ]
     },
