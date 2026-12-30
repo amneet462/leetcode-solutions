@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 177 | 45 | 122 | 10 |
+| 178 | 46 | 122 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 10 days | 86 |
+| 1 days | 10 days | 87 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 4 |
 | 2026-11-21 | 2 |
 | 2026-11-24 | 6 |
 | 2026-11-25 | 1 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 3 |
 | 2026-12-24 | 4 |
 | 2026-12-25 | 2 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 95 | 54% |
+| Array | 96 | 54% |
 | Binary Tree | 39 | 22% |
 | Tree | 39 | 22% |
 | Dynamic Programming | 37 | 21% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 95 |
+| [Array](Topics/array/) | 96 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -77,7 +77,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 4 |
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 16 |
+| [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Hungarian Algorithm](Topics/hungarian-algorithm/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 5 |
@@ -99,7 +99,7 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 14 |
+| [Sorting](Topics/sorting/) | 15 |
 | [Stack](Topics/stack/) | 27 |
 | [String](Topics/string/) | 22 |
 | [String Matching](Topics/string-matching/) | 1 |
