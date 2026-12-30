@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 178 | 46 | 122 | 10 |
+| 179 | 47 | 122 | 10 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 3 |
 | 2026-12-24 | 4 |
 | 2026-12-25 | 2 |
-| 2026-12-30 | 1 |
+| 2026-12-30 | 2 |
 
 ## Top Tags
 
@@ -42,8 +42,8 @@ Contains topicwise list of solved problems.
 | Stack | 27 | 15% |
 | Two Pointers | 26 | 15% |
 | Breadth-First Search | 25 | 14% |
-| String | 22 | 12% |
-| Binary Search | 17 | 10% |
+| String | 23 | 13% |
+| Hash Table | 18 | 10% |
 
 ## Topics
 
@@ -77,7 +77,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 4 |
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 17 |
+| [Hash Table](Topics/hash-table/) | 18 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Hungarian Algorithm](Topics/hungarian-algorithm/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 5 |
@@ -99,9 +99,9 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 15 |
+| [Sorting](Topics/sorting/) | 16 |
 | [Stack](Topics/stack/) | 27 |
-| [String](Topics/string/) | 22 |
+| [String](Topics/string/) | 23 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Successive Shortest Path Algorithm](Topics/successive-shortest-path-algorithm/) | 1 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
