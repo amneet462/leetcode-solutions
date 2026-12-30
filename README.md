@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 179 | 47 | 122 | 10 |
+| 180 | 47 | 123 | 10 |
 
 ## Activity
 
@@ -28,29 +28,29 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 3 |
 | 2026-12-24 | 4 |
 | 2026-12-25 | 2 |
-| 2026-12-30 | 2 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 96 | 54% |
+| Array | 97 | 54% |
 | Binary Tree | 39 | 22% |
 | Tree | 39 | 22% |
 | Dynamic Programming | 37 | 21% |
-| Depth-First Search | 35 | 20% |
+| Depth-First Search | 35 | 19% |
 | Stack | 27 | 15% |
-| Two Pointers | 26 | 15% |
+| Two Pointers | 26 | 14% |
 | Breadth-First Search | 25 | 14% |
-| String | 23 | 13% |
-| Hash Table | 18 | 10% |
+| String | 24 | 13% |
+| Hash Table | 19 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 96 |
+| [Array](Topics/array/) | 97 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -65,10 +65,10 @@ Contains topicwise list of solved problems.
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 35 |
-| [Design](Topics/design/) | 5 |
-| [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
+| [data-stream](Topics/data-stream/) | 0 |
+| [depth-first-search](Topics/depth-first-search/) | 0 |
+| [design](Topics/design/) | 0 |
+| [directed-acyclic-graph](Topics/directed-acyclic-graph/) | 0 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 37 |
@@ -77,7 +77,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 4 |
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 18 |
+| [Hash Table](Topics/hash-table/) | 19 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Hungarian Algorithm](Topics/hungarian-algorithm/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 5 |
@@ -99,9 +99,9 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 16 |
+| [Sorting](Topics/sorting/) | 17 |
 | [Stack](Topics/stack/) | 27 |
-| [String](Topics/string/) | 23 |
+| [String](Topics/string/) | 24 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Successive Shortest Path Algorithm](Topics/successive-shortest-path-algorithm/) | 1 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
