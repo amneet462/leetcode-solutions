@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T14:04:54.455Z",
+  "updatedAt": "2026-12-30T14:14:07.362Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0036-valid-sudoku/0036-valid-sudoku.java",
           "sha": "a7d32669f47ea98ce4a92a25bf7cb1fe1b3c4715",
           "lastSyncedAt": "2026-11-13T09:28:16.402Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0049-group-anagrams.java",
+          "path": "0049-group-anagrams/0049-group-anagrams.java",
+          "sha": "c19395f557570e5b4bef84c36ac97c6c1fd42054",
+          "lastSyncedAt": "2026-12-30T14:14:07.362Z"
         }
       ]
     },
