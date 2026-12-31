@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 180 | 47 | 123 | 10 |
+| 181 | 47 | 124 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 87 |
+| 2 days | 10 days | 88 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-21 | 2 |
 | 2026-11-24 | 6 |
 | 2026-11-25 | 1 |
 | 2026-11-30 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 4 |
 | 2026-12-25 | 2 |
 | 2026-12-30 | 3 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
@@ -37,13 +37,13 @@ Contains topicwise list of solved problems.
 | Array | 97 | 54% |
 | Binary Tree | 39 | 22% |
 | Tree | 39 | 22% |
-| Dynamic Programming | 37 | 21% |
+| Dynamic Programming | 37 | 20% |
 | Depth-First Search | 35 | 19% |
 | Stack | 27 | 15% |
 | Two Pointers | 26 | 14% |
 | Breadth-First Search | 25 | 14% |
-| String | 24 | 13% |
-| Hash Table | 19 | 11% |
+| String | 25 | 14% |
+| Hash Table | 20 | 11% |
 
 ## Topics
 
@@ -77,7 +77,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 4 |
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 19 |
+| [Hash Table](Topics/hash-table/) | 20 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Hungarian Algorithm](Topics/hungarian-algorithm/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 5 |
@@ -98,10 +98,10 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 8 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
-| [Sliding Window](Topics/sliding-window/) | 8 |
+| [Sliding Window](Topics/sliding-window/) | 9 |
 | [Sorting](Topics/sorting/) | 17 |
 | [Stack](Topics/stack/) | 27 |
-| [String](Topics/string/) | 24 |
+| [String](Topics/string/) | 25 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Successive Shortest Path Algorithm](Topics/successive-shortest-path-algorithm/) | 1 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
