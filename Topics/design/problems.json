@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-13T09:27:00.293Z",
+  "updatedAt": "2026-12-31T15:18:52.686Z",
   "problems": [
     {
       "frontendId": "155",
@@ -84,6 +84,26 @@
           "path": "0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.java",
           "sha": "5969e8d3172b11a33f0140e188a223224ef18d35",
           "lastSyncedAt": "2026-11-13T09:12:36.809Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "0303-range-sum-query-immutable/",
+      "readmePath": "0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0303-range-sum-query-immutable.java",
+          "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
+          "sha": "3a0d8e567d6c99ae36f9fde4c252b71ba49479f9",
+          "lastSyncedAt": "2026-12-31T15:18:52.686Z"
         }
       ]
     },
