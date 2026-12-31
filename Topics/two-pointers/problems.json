@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-31T05:07:40.633Z",
+  "updatedAt": "2026-12-31T05:15:22.864Z",
   "problems": [
     {
       "frontendId": "11",
@@ -283,7 +283,7 @@
           "filename": "0167-two-sum-ii-input-array-is-sorted.java",
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "f5f62f2820203c6fbc8133d122e4a7907f0a3297",
-          "lastSyncedAt": "2026-11-13T09:09:30.969Z"
+          "lastSyncedAt": "2026-12-31T05:15:22.864Z"
         }
       ]
     },
