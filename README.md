@@ -65,10 +65,10 @@ Contains topicwise list of solved problems.
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [data-stream](Topics/data-stream/) | 0 |
-| [depth-first-search](Topics/depth-first-search/) | 0 |
-| [design](Topics/design/) | 0 |
-| [directed-acyclic-graph](Topics/directed-acyclic-graph/) | 0 |
+| [Data Stream](Topics/data-stream/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 35 |
+| [Design](Topics/design/) | 5 |
+| [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 37 |
