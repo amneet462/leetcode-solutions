@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 182 | 47 | 125 | 10 |
+| 183 | 48 | 125 | 10 |
 
 ## Activity
 
@@ -28,13 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 4 |
 | 2026-12-25 | 2 |
 | 2026-12-30 | 3 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 97 | 53% |
+| Array | 98 | 54% |
 | Binary Tree | 39 | 21% |
 | Tree | 39 | 21% |
 | Dynamic Programming | 37 | 20% |
@@ -43,14 +43,14 @@ Contains topicwise list of solved problems.
 | Two Pointers | 27 | 15% |
 | String | 26 | 14% |
 | Breadth-First Search | 25 | 14% |
-| Hash Table | 21 | 12% |
+| Hash Table | 21 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 97 |
+| [Array](Topics/array/) | 98 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 35 |
-| [Design](Topics/design/) | 5 |
+| [Design](Topics/design/) | 6 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
@@ -91,7 +91,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 11 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 8 |
+| [Prefix Sum](Topics/prefix-sum/) | 9 |
 | [Queue](Topics/queue/) | 3 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
