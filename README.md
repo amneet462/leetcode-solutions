@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 181 | 47 | 124 | 10 |
+| 182 | 47 | 125 | 10 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 4 |
 | 2026-12-25 | 2 |
 | 2026-12-30 | 3 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 97 | 54% |
-| Binary Tree | 39 | 22% |
-| Tree | 39 | 22% |
+| Array | 97 | 53% |
+| Binary Tree | 39 | 21% |
+| Tree | 39 | 21% |
 | Dynamic Programming | 37 | 20% |
 | Depth-First Search | 35 | 19% |
 | Stack | 27 | 15% |
-| Two Pointers | 26 | 14% |
+| Two Pointers | 27 | 15% |
+| String | 26 | 14% |
 | Breadth-First Search | 25 | 14% |
-| String | 25 | 14% |
-| Hash Table | 20 | 11% |
+| Hash Table | 21 | 12% |
 
 ## Topics
 
@@ -77,7 +77,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 4 |
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 20 |
+| [Hash Table](Topics/hash-table/) | 21 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Hungarian Algorithm](Topics/hungarian-algorithm/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 5 |
@@ -98,16 +98,16 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 8 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
-| [Sliding Window](Topics/sliding-window/) | 9 |
+| [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 17 |
 | [Stack](Topics/stack/) | 27 |
-| [String](Topics/string/) | 25 |
+| [String](Topics/string/) | 26 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Successive Shortest Path Algorithm](Topics/successive-shortest-path-algorithm/) | 1 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 39 |
-| [Two Pointers](Topics/two-pointers/) | 26 |
+| [Two Pointers](Topics/two-pointers/) | 27 |
 | [Union-Find](Topics/union-find/) | 6 |
 <!---LeetHub Summary End-->
