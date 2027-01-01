@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T03:52:41.783Z",
+  "updatedAt": "2027-01-01T04:19:14.916Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1284,6 +1284,26 @@
           "path": "0518-coin-change-ii/0518-coin-change-ii.java",
           "sha": "dd3d81be5196f5afee70192f0389a37ba49d66cc",
           "lastSyncedAt": "2026-12-13T12:16:02.714Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "525",
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
+      "problemName": "0525-contiguous-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/contiguous-array/",
+      "folderPath": "0525-contiguous-array/",
+      "readmePath": "0525-contiguous-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0525-contiguous-array.java",
+          "path": "0525-contiguous-array/0525-contiguous-array.java",
+          "sha": "497e8e5b75efd322b505c3058ec2955561db3a3a",
+          "lastSyncedAt": "2027-01-01T04:19:14.916Z"
         }
       ]
     },
