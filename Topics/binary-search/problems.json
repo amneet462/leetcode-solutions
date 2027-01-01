@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T05:35:06.225Z",
+  "updatedAt": "2027-01-01T05:42:24.835Z",
   "problems": [
     {
       "frontendId": "33",
@@ -103,7 +103,7 @@
           "filename": "0153-find-minimum-in-rotated-sorted-array.java",
           "path": "0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
           "sha": "ee6db4f8b011b63b747706c9e297797a3088cea6",
-          "lastSyncedAt": "2026-11-13T09:30:51.921Z"
+          "lastSyncedAt": "2027-01-01T05:42:24.835Z"
         }
       ]
     },
