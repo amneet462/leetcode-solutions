@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 183 | 48 | 125 | 10 |
+| 184 | 48 | 126 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 10 days | 88 |
+| 3 days | 10 days | 89 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-24 | 6 |
 | 2026-11-25 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-04 | 1 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 2 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 3 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 98 | 54% |
+| Array | 99 | 54% |
 | Binary Tree | 39 | 21% |
 | Tree | 39 | 21% |
 | Dynamic Programming | 37 | 20% |
@@ -43,14 +43,14 @@ Contains topicwise list of solved problems.
 | Two Pointers | 27 | 15% |
 | String | 26 | 14% |
 | Breadth-First Search | 25 | 14% |
-| Hash Table | 21 | 11% |
+| Hash Table | 22 | 12% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 98 |
+| [Array](Topics/array/) | 99 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -77,7 +77,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 4 |
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 21 |
+| [Hash Table](Topics/hash-table/) | 22 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Hungarian Algorithm](Topics/hungarian-algorithm/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 5 |
@@ -91,7 +91,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 11 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 9 |
+| [Prefix Sum](Topics/prefix-sum/) | 10 |
 | [Queue](Topics/queue/) | 3 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
