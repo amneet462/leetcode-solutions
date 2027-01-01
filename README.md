@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 188 | 49 | 129 | 10 |
+| 189 | 50 | 129 | 10 |
 
 ## Activity
 
@@ -28,13 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 2 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 5 |
+| 2027-01-01 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 103 | 55% |
+| Array | 103 | 54% |
 | Binary Tree | 39 | 21% |
 | Tree | 39 | 21% |
 | Dynamic Programming | 38 | 20% |
@@ -54,7 +54,7 @@ Contains topicwise list of solved problems.
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
-| [Binary Search](Topics/binary-search/) | 20 |
+| [Binary Search](Topics/binary-search/) | 21 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 39 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
@@ -84,12 +84,13 @@ Contains topicwise list of solved problems.
 | [Linked List](Topics/linked-list/) | 15 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 14 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 11 |
+| [Newton's Method](Topics/newtons-method/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 10 |
 | [Queue](Topics/queue/) | 4 |
