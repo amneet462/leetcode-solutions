@@ -5,7 +5,7 @@
     "name": "Monotonic Queue",
     "tagId": "61071"
   },
-  "updatedAt": "2026-11-21T06:04:54.482Z",
+  "updatedAt": "2027-01-01T04:42:29.336Z",
   "problems": [
     {
       "frontendId": "239",
@@ -24,6 +24,26 @@
           "path": "0239-sliding-window-maximum/0239-sliding-window-maximum.java",
           "sha": "d3c9e5837c7d0e4c649263b2b5e8ecf660d76462",
           "lastSyncedAt": "2026-11-21T06:04:54.482Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "918",
+      "title": "Maximum Sum Circular Subarray",
+      "slug": "maximum-sum-circular-subarray",
+      "problemName": "0918-maximum-sum-circular-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+      "folderPath": "0918-maximum-sum-circular-subarray/",
+      "readmePath": "0918-maximum-sum-circular-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0918-maximum-sum-circular-subarray.java",
+          "path": "0918-maximum-sum-circular-subarray/0918-maximum-sum-circular-subarray.java",
+          "sha": "7b315a6eeec4e6bc20afe2151556baa6cf7fb27a",
+          "lastSyncedAt": "2027-01-01T04:42:29.336Z"
         }
       ]
     }
