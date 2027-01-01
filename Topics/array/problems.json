@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T06:05:07.341Z",
+  "updatedAt": "2027-01-01T14:57:08.399Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1863,7 +1863,7 @@
           "filename": "1011-capacity-to-ship-packages-within-d-days.java",
           "path": "1011-capacity-to-ship-packages-within-d-days/1011-capacity-to-ship-packages-within-d-days.java",
           "sha": "10ebcd5c6d7de42417a9bc9ae6bf6927928cae40",
-          "lastSyncedAt": "2026-11-13T09:30:07.288Z"
+          "lastSyncedAt": "2027-01-01T14:57:08.399Z"
         }
       ]
     },
