@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 189 | 50 | 129 | 10 |
+| 190 | 50 | 130 | 10 |
 
 ## Activity
 
@@ -28,33 +28,33 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 2 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 6 |
+| 2027-01-01 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 103 | 54% |
+| Array | 104 | 55% |
 | Binary Tree | 39 | 21% |
 | Tree | 39 | 21% |
 | Dynamic Programming | 38 | 20% |
-| Depth-First Search | 35 | 19% |
+| Depth-First Search | 35 | 18% |
 | Stack | 27 | 14% |
 | Two Pointers | 27 | 14% |
 | String | 26 | 14% |
 | Breadth-First Search | 25 | 13% |
-| Hash Table | 22 | 12% |
+| Binary Search | 22 | 12% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 103 |
+| [Array](Topics/array/) | 104 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
-| [Binary Search](Topics/binary-search/) | 21 |
+| [Binary Search](Topics/binary-search/) | 22 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 39 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
@@ -100,7 +100,7 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 10 |
-| [Sorting](Topics/sorting/) | 17 |
+| [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 27 |
 | [String](Topics/string/) | 26 |
 | [String Matching](Topics/string-matching/) | 1 |
