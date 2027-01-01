@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 184 | 48 | 126 | 10 |
+| 185 | 48 | 127 | 10 |
 
 ## Activity
 
@@ -28,16 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 2 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 99 | 54% |
+| Array | 100 | 54% |
 | Binary Tree | 39 | 21% |
 | Tree | 39 | 21% |
-| Dynamic Programming | 37 | 20% |
+| Dynamic Programming | 38 | 21% |
 | Depth-First Search | 35 | 19% |
 | Stack | 27 | 15% |
 | Two Pointers | 27 | 15% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 99 |
+| [Array](Topics/array/) | 100 |
 | [Backtracking](Topics/backtracking/) | 14 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
@@ -69,9 +69,9 @@ Contains topicwise list of solved problems.
 | [Depth-First Search](Topics/depth-first-search/) | 35 |
 | [Design](Topics/design/) | 6 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 37 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 38 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 4 |
@@ -88,11 +88,11 @@ Contains topicwise list of solved problems.
 | [Matrix](Topics/matrix/) | 14 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
-| [Monotonic Queue](Topics/monotonic-queue/) | 1 |
+| [Monotonic Queue](Topics/monotonic-queue/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 11 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 10 |
-| [Queue](Topics/queue/) | 3 |
+| [Queue](Topics/queue/) | 4 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 8 |
