@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-12T10:44:01.371Z",
+  "updatedAt": "2027-01-02T04:38:36.297Z",
   "problems": [
     {
       "frontendId": "79",
@@ -523,7 +523,7 @@
           "filename": "0547-number-of-provinces.java",
           "path": "0547-number-of-provinces/0547-number-of-provinces.java",
           "sha": "3acab996767e5866012a1a008607ce3e5dcf2107",
-          "lastSyncedAt": "2026-12-07T06:40:02.740Z"
+          "lastSyncedAt": "2027-01-02T04:38:36.297Z"
         }
       ]
     },
