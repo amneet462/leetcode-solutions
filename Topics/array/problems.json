@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T04:56:33.347Z",
+  "updatedAt": "2027-01-02T05:42:33.707Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1803,7 +1803,7 @@
           "filename": "0994-rotting-oranges.java",
           "path": "0994-rotting-oranges/0994-rotting-oranges.java",
           "sha": "8398874e33f1e30512d205f6b8334f383e160aaf",
-          "lastSyncedAt": "2026-12-08T05:45:23.179Z"
+          "lastSyncedAt": "2027-01-02T05:42:33.707Z"
         }
       ]
     },
